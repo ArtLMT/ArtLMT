@@ -1,62 +1,32 @@
-# Hi there 👋 I'm Lê Minh Thành (Art)
+# Lê Minh Thành
 
-🎓 IT student at University of Greenwich  
-💻 Aspiring Software Engineer  
-🌱 Currently learning Backend Development, Spring Boot, and System Design  
-🚀 Interested in Web Development, Software Architecture, and Building Real Projects
+**Freelance web developer** in Vietnam · **Aspiring AI Agent Engineer**
 
----
+<a href="https://artlmt.com/"><img src="./assets/portfolio.png" width="100%" alt="View my portfolio at artlmt.com ↗"></a>
 
-## 🛠 Tech Stack
+I study IT at the University of Greenwich and build websites for individuals and small brands. I’m also learning to build AI agents that can use tools and check their own work.
 
-### Languages
-![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+### <img src="./assets/stack.svg" width="19" alt=""> &nbsp;Tech stack
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+**Languages** &nbsp; `Java` `TypeScript` `JavaScript` `Python`  
+**Backend** &nbsp; `Spring Boot` `Node.js` `PostgreSQL` `Redis`  
+**Frontend** &nbsp; `React` `Next.js` `Tailwind CSS`  
+**Tools** &nbsp; `Git` `Docker`
 
-### Backend & Database
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+### <img src="./assets/film.svg" width="19" alt=""> &nbsp;Selected work
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github)
+<p>
+  <a href="https://artlmt.com/projects/room-of-memories/"><img src="./assets/room.png" width="32%" alt="Room of Memories — interactive Christmas gift"></a>
+  <a href="https://artlmt.com/projects/flowerplus/"><img src="./assets/flower.png" width="32%" alt="FlowerPlus — custom bouquet builder"></a>
+  <a href="https://artlmt.com/projects/playmate/"><img src="./assets/playmate.png" width="32%" alt="Playmate — browser games for friends"></a>
+  <br>
+  <a href="https://github.com/ArtLMT/Room-of-memories"><img src="./assets/room-code.png" width="16%" alt="Room of Memories on GitHub"></a><a href="https://room.artlmt.com/"><img src="./assets/demo.png" width="16%" alt="Live demo of Room of Memories"></a>
+  <a href="https://github.com/ArtLMT/FYP_FlowerPlus"><img src="./assets/frontend.png" width="16%" alt="FlowerPlus frontend on GitHub"></a><a href="https://github.com/ArtLMT/FYP_FlowerPlus_Backend"><img src="./assets/backend.png" width="16%" alt="FlowerPlus backend on GitHub"></a>
+  <a href="https://artlmt.com/projects/playmate/"><img src="./assets/details.png" width="32%" alt="Playmate project details"></a>
+</p>
 
----
+### <img src="./assets/prompt.svg" width="19" alt=""> &nbsp;Working with AI agents
 
-## 📌 Current Goals
+I start by writing down what should happen, then use AI coding agents for a first pass. I review the changes and test the result myself.
 
-- Build real-world backend projects
-- Improve software architecture knowledge
-- Learn scalable system design
-- Become better at clean code and problem solving
-
----
-
-## 📊 GitHub Stats
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=ArtLMT&theme=dark)](https://git.io/streak-stats)
-
-![](https://github-readme-stats.vercel.app/api?username=ArtLMT&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ArtLMT&layout=compact&theme=tokyonight)
-
----
-
-## 📫 Connect With Me
-
-
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/users/408969940146847754)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/lmthanh_/)
-
-
----
-
-> “Learning step by step is still progress.”
+I’m interested in building agents that test real user flows. In **FlowerPlus**, for example, an agent could add a flower to a bouquet, remove it and verify that the price returns to the original total.
