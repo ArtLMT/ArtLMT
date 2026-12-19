@@ -18,11 +18,11 @@ I study IT at the University of Greenwich and build websites for individuals and
 <p>
   <a href="https://artlmt.com/projects/room-of-memories/"><img src="./assets/room.png" width="32%" alt="Room of Memories — interactive Christmas gift"></a>
   <a href="https://artlmt.com/projects/flowerplus/"><img src="./assets/flower.png" width="32%" alt="FlowerPlus — custom bouquet builder"></a>
-  <a href="https://artlmt.com/projects/playmate/"><img src="./assets/playmate.png" width="32%" alt="Playmate — browser games for friends"></a>
+  <a href="https://mokucade.artlmt.com/"><img src="./assets/mokucade.png" width="32%" alt="Mokucade — browser games for friends"></a>
   <br>
   <a href="https://github.com/ArtLMT/Room-of-memories"><img src="./assets/room-code.png" width="16%" alt="Room of Memories on GitHub"></a><a href="https://room.artlmt.com/"><img src="./assets/demo.png" width="16%" alt="Live demo of Room of Memories"></a>
   <a href="https://github.com/ArtLMT/FYP_FlowerPlus"><img src="./assets/frontend.png" width="16%" alt="FlowerPlus frontend on GitHub"></a><a href="https://github.com/ArtLMT/FYP_FlowerPlus_Backend"><img src="./assets/backend.png" width="16%" alt="FlowerPlus backend on GitHub"></a>
-  <a href="https://artlmt.com/projects/playmate/"><img src="./assets/details.png" width="32%" alt="Playmate project details"></a>
+  <a href="https://artlmt.com/projects/mokucade/"><img src="./assets/details.png" width="32%" alt="Mokucade project details"></a>
 </p>
 
 ### <img src="./assets/prompt.svg" width="19" alt=""> &nbsp;Working with AI agents
